@@ -1,0 +1,7 @@
+.venv/
+.runtime/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+.env*
+!.env.example
