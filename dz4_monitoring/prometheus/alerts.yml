@@ -1,0 +1,11 @@
+groups:
+  - name: model_quality
+    rules:
+      - alert: ModelF1Low
+        expr: ml_model_f1 < 0.75
+        for: 15s
+        labels:
+          severity: warning
+        annotations:
+          summary: 'F1 кредитной модели ниже 0.75'
+          description: 'F1(good) = {{ $value }}. Порог нарушен более 15 секунд.'
